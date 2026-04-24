@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Projekt – Dropmagic</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #ff8fab;
+    --light: #fff1f5;
+    --accent: #ffc2d1;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #fff1f5, #fde2e4);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(120deg, #ffb3c6, #ffc2d1);
+    color: white;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: white;
+    padding: 10px;
+    gap: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+nav button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background: var(--light);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: var(--accent);
+}
+
+/* CONTENT */
+.section {
+    display: none;
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    animation: fade 0.5s ease;
+}
+
+.section.active {
+    display: block;
+}
+
+h2 {
+    color: var(--pink);
+}
+
+h3 {
+    margin-top: 15px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+a {
+    color: #d6336c;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--accent);
+}
+
+/* ANIMATION */
+@keyframes fade {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💖 AI Projekt – Dropmagic</h1>
+    <p>Skapad av <strong>Tilde Gavik</strong></p>
+</header>
+
+<nav>
+    <button onclick="showSection('verktyg')">🛠️ Verktyget</button>
+    <button onclick="showSection('beskrivning')">📖 Beskrivning</button>
+    <button onclick="showSection('usecase')">⚙️ Use Case</button>
+    <button onclick="showSection('analys')">🧠 Analys</button>
+</nav>
+
+<div id="verktyg" class="section active">
+    <h2>🛠️ Verktyget</h2>
+    <p><strong>Namn:</strong> Dropmagic</p>
+    <p><strong>Länk:</strong> 
+        <a href="https://www.dropmagic.ai" target="_blank">https://www.dropmagic.ai</a>
+    </p>
+</div>
+
+<div id="beskrivning" class="section">
+    <h2>📖 Allmän beskrivning</h2>
+
+    <p>
+    Dropmagic är ett AI-verktyg som automatiskt skapar e-handelsbutiker utifrån en produktlänk.
+    Verktyget genererar design, text, bilder och struktur utan att användaren behöver programmera.
+    </p>
+
+    <h3>🎯 Vad används det till?</h3>
+    <p>
+    Verktyget används för att snabbt bygga webbutiker och testa affärsidéer.
+    </p>
+
+    <h3>✨ Fördelar</h3>
+    <ul>
+        <li>Snabbt och effektivt</li>
+        <li>Ingen teknisk kunskap krävs</li>
+        <li>Automatiserad design</li>
+        <li>Mobilanpassning</li>
+    </ul>
+
+    <h3>👥 Användningsområden</h3>
+    <p>
+    Passar entreprenörer, studenter och småföretag som vill testa e-handel snabbt.
+    </p>
+</div>
+
+<div id="usecase" class="section">
+    <h2>⚙️ Användning – Use Case</h2>
+
+    <h3>🚀 Mål</h3>
+    <p>
+    Målet var att undersöka hur snabbt en fungerande e-handelssida kan skapas med AI.
+    </p>
+
+    <h3>🧪 Process</h3>
+    <p>
+    Jag började med att välja "Import from supplier link" och klistrade in en produkt från Amazon.
+    </p>
+
+    <p>
+    Därefter valde jag målgruppen "Remote worker", vilket påverkade marknadsföringen.
+    </p>
+
+    <p>
+    Verktyget skapade automatiskt en webbutik med bilder och produktbeskrivningar.
+    </p>
+
+    <h3>🛠️ Justeringar</h3>
+    <p>
+    Jag testade att ändra layout och innehåll för att förstå hur flexibel lösningen är.
+    </p>
+</div>
+
+<div id="analys" class="section">
+    <h2>🧠 Slutlig analys</h2>
+
+    <p>
+    Dropmagic visar tydligt hur AI kan effektivisera komplexa arbetsprocesser. Verktyget möjliggör snabb skapelse av webbutiker och sänker tröskeln för digitalt entreprenörskap.
+    </p>
+
+    <p>
+    En styrka är tillgängligheten – fler kan skapa digitala lösningar utan teknisk bakgrund. Detta är ett tydligt exempel på hur AI demokratiserar teknik.
+    </p>
+
+    <p>
+    Samtidigt innebär automatiseringen att resultatet ofta blir generiskt. Det kan göra det svårare att skapa en unik identitet och konkurrera på marknaden.
+    </p>
+
+    <p>
+    Det finns även en balans mellan effektivitet och kontroll. Ju mer AI gör, desto mindre kontroll har användaren över detaljer.
+    </p>
+
+    <p>
+    Slutsatsen är att Dropmagic är mycket effektivt för prototyper och idétestning, men mindre lämpligt som enda verktyg för avancerade och unika projekt.
+    </p>
+</div>
+
+<footer>
+    <p>© 2026 – Tilde Gavik</p>
+</footer>
+
+<script>
+function showSection(id) {
+    document.querySelectorAll('.section').forEach(sec => {
+        sec.classList.remove('active');
+    });
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
